@@ -49,7 +49,7 @@ We're a small team: a developer, a vibe coder and an architect who does the 3D s
 
 ## Docs
 
-Start with [Getting started](https://cocobox.io/docs/getting-started/), or browse [all the docs](https://cocobox.io/docs).
+Start with [Getting started](https://cocobox.io/docs/getting-started/), or browse [all the docs](https://cocobox.io/docs). For how many agents and tabs it handles, see [Performance](PERFORMANCE.md).
 
 ## Report a bug or ask for a feature
 
