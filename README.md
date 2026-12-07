@@ -29,13 +29,13 @@
 </p>
 
 <p align="center">
-  <a href="https://cocobox.io/#video"><img src=".github/assets/ad-poster.webp" width="720" alt="Play the 52-second Cocobox video: 150 agents, the 3D office, channels, agents opening agents, database approvals with undo, and the phone"></a>
-  <br>
-  <a href="https://cocobox.io/#video">▶ Watch the 52-second tour</a>
+  <a href="https://cocobox.io"><img src=".github/assets/screenshot.webp" alt="Cocobox: agent tabs in the sidebar, a chat with an agent's changes, and the Ship panel"></a>
 </p>
 
 <p align="center">
-  <a href="https://cocobox.io"><img src=".github/assets/screenshot.webp" alt="Cocobox: agent tabs in the sidebar, a chat with an agent's changes, and the Ship panel"></a>
+  <a href="https://cocobox.io/#video"><img src=".github/assets/ad-poster.webp" width="720" alt="Play the 52-second Cocobox video: 150 agents, the 3D office, channels, agents opening agents, database approvals with undo, and the phone"></a>
+  <br>
+  <a href="https://cocobox.io/#video">▶ Watch the 52-second tour</a>
 </p>
 
 Cocobox works with Claude Code, GitHub Copilot, Codex and more. It is free to use, including commercially. The source is closed; this repository holds the releases and the issue tracker.
