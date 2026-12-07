@@ -20,12 +20,12 @@
   <a href="https://github.com/cocobox-io/cocobox/issues/new/choose">Report an issue</a>
   &nbsp;·&nbsp;
   <a href="https://cocobox.io">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://buy.stripe.com/4gM4gz4V7bBN5Lb3Vc0kE00">Support Cocobox ♥</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/cocobox-io/cocobox/releases/latest"><img src="https://img.shields.io/github/v/release/cocobox-io/cocobox?label=latest&color=69d9cd&labelColor=182220" alt="Latest release"></a>
+  &nbsp;
+  <a href="https://buy.stripe.com/4gM4gz4V7bBN5Lb3Vc0kE00"><img src="https://img.shields.io/badge/%E2%99%A5_Support_Cocobox-69d9cd?style=for-the-badge&labelColor=182220" alt="♥ Support Cocobox"></a>
 </p>
 
 <p align="center">
