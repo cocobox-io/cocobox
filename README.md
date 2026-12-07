@@ -20,6 +20,8 @@
   <a href="https://github.com/cocobox-io/cocobox/issues/new/choose">Report an issue</a>
   &nbsp;·&nbsp;
   <a href="https://cocobox.io">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://buy.stripe.com/4gM4gz4V7bBN5Lb3Vc0kE00">Support Cocobox ♥</a>
 </p>
 
 <p align="center">
@@ -46,6 +48,8 @@ We're a small team: a developer, a vibe coder and an architect who does the 3D s
 - **Pro pays for servers.** We only charge for what runs on our servers: reaching your desk from a phone or browser, and sync.
 - **Runs on your machine.** Without Pro, your work stays on your computer and goes only to the AI providers you choose.
 - **An office to watch.** While you work, your agents and the helpers they bring in show up in a little office, at their desks.
+
+Free stays free. If Cocobox helps you, [chip in what you like ♥](https://buy.stripe.com/4gM4gz4V7bBN5Lb3Vc0kE00).
 
 ## Download
 
