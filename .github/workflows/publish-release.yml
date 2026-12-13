@@ -37,6 +37,9 @@ jobs:
           DMG="Cocobox_${VERSION}_aarch64.dmg"
           curl -fsSL -A github-release -o "$DMG" "https://releases.cocobox.io/darwin-aarch64/$DMG"
           FILES=("$DMG")
+          # Intel Mac, since 0.18.0 (earlier versions were one DMG).
+          F="Cocobox_${VERSION}_x64.dmg"
+          curl -fsSL -A github-release -o "$F" "https://releases.cocobox.io/darwin-x86_64/$F" && FILES+=("$F") || rm -f "$F"
           # Linux, when this version shipped one.
           for F in "Cocobox_${VERSION}_amd64.AppImage" "Cocobox_${VERSION}_amd64.deb"; do
             curl -fsSL -A github-release -o "$F" "https://releases.cocobox.io/linux-x86_64/$F" && FILES+=("$F") || rm -f "$F"
