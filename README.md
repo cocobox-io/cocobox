@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cocobox.io/#video"><img src=".github/assets/ad-poster.webp" width="720" alt="Play the 52-second Cocobox video: 150 agents, the 3D office, channels, agents opening agents, database approvals with undo, and the phone"></a>
+  <a href="https://cocobox.io/#video"><img src=".github/assets/ad-poster.webp" width="720" alt="Play the 52-second Cocobox video: manager chats, agents opening agents, the 3D office, channels, who wrote each line, undo after a restart, handoff links and database approvals"></a>
   <br>
   <a href="https://cocobox.io/#video">▶ Watch the 52-second tour</a>
 </p>
